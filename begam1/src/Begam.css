@@ -40,22 +40,98 @@
     background-color: rgba(0,0,0,0.5)   ;
 }
 
-.buttonj{
+
+.buttonj button{
+    width: 70px;
+    height: 45px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(45deg, #8e2de2, #c471ed);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
     position: relative;
     top: 280px;
-    left: 20px;
-    color:blueviolet;
-    display: flex;
-    padding: 10px;
-    border-radius: 5px;
-        background-color: rgba(0,0,0,0.5)   ;
-  
-   
-   
 }
+
+.buttonj button:hover{
+    transform: scale(1.05);
+    background: linear-gradient(45deg, #7b1fa2, #b5179e);
+}
+
 .combin{
     display: flex;
     gap: 20px;
     
     
+}
+
+
+@media screen and (max-width: 768px){
+
+    .container{
+        padding: 20px;
+        flex-direction: column;
+    }
+
+    .text{
+        width: 95%;
+        height: auto;
+        left: 0px;
+        top: 0px;
+        padding: 20px;
+        gap: 15px;
+    }
+
+    .text h1{
+        font-size: 24px;
+    }
+
+    .text h2{
+        font-size: 18px;
+    }
+
+    .text p{
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .combin{
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        gap: 15px;
+        margin-top: 20px;
+    }
+
+    .inputbox{
+        top: 0px;
+        left: 0px;
+        width: 90%;
+    }
+
+    .inputbox input{
+        width: 100%;
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    .buttonj{
+        top: 0px;
+        left: 0px;
+        width: 90%;
+        justify-content: center;
+    }
+
+    .buttonj button{
+        width: 100%;
+        padding: 12px;
+        font-size: 16px;
+        border: none;
+        border-radius: 5px;
+        background-color: blueviolet;
+        color: white;
+    }
 }
