@@ -4,9 +4,11 @@
 }
 .container{
     width: 100%;
-    height: 100vh;
-    background-image: url("ram.jpeg");
+    min-height: 100vh;
+    background-image: url("/ram.jpeg");
     background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
     display: flex;
     justify-content: center;
     align-items: center;
